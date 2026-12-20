@@ -5,6 +5,8 @@
 ### 1. Project Overview
 This project evaluates pretrained YOLOv8n and compares it with a fine-tuned
 YOLOv8n model for small-object detection using the VisDrone2019 dataset.
+Notebook Link: 
+https://colab.research.google.com/drive/1cjnmLge_c5hCCDBH5FHI1WwiJfQz50GI?usp=sharing
 
 The objective is to investigate whether fine-tuning improves object detection
 in crowded aerial and traffic scenes.
